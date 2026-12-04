@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/astropy/astropy-{{ version }}.tar.gz
-  sha256: ae48bc26b1feaeb603cd94bd1fa1aa39137a115fe931b7f13787ab420e8c3070
+  sha256: 88451384542a3549140ee44f2de4cfca9f27800a2f75ac83bbee7fa4f6a5b72f
 
 build:
   number: 0
