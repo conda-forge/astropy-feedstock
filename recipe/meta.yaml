@@ -113,7 +113,8 @@ outputs:
         - beautifulsoup4 >=4.9.3
         - html5lib >=1.1
         - bleach >=3.2.1
-        - pandas >=2.0
+        # 7.2.x parquet reader doesn't handle pandas 3 large_string columns (fixed in 8.0, astropy#19658)
+        - pandas >=2.0,<3
         - sortedcontainers >=2.1.0
         - pytz >=2016.10
         - jplephem >=2.17.0
@@ -129,6 +130,8 @@ outputs:
       requires:
         - python {{ python_min }}
         - pytest-astropy
+        # narwhals >=2.29 emits a dask FutureWarning that breaks test_df.py in 7.2.4 (astropy#20899)
+        - narwhals <2.29
       commands:
         - pip check
         - fits2bitmap --help
