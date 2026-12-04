@@ -1,4 +1,4 @@
-{% set version = "7.2.0" %}
+{% set version = "7.2.4" %}
 {% set python_min = python_min | default("3.11") %}
 {% set min_py = python_min | replace('.', '') | int %}
 {% set py = py | default(min_py) %}
